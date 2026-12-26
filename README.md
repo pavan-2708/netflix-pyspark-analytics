@@ -71,10 +71,7 @@ Exploding multi-country collaborations shows Netflix's catalog is led by:
 - **`TV Show`:** 35.5% recall / 56.6% precision
 - **Takeaway:** Description text alone carries meaningful signal above the majority baseline, while the 69.6% / 30.4% class imbalance pulls predictions toward `Movie`. Adding class weights (`weightCol`) or dense embeddings (Word2Vec / transformer embeddings) is the clearest lever to lift `TV Show` recall.
 
-## Visualizations
-![Top 10 Content-Producing Countries](charts/top_countries.png)
-![Titles Added per Year](charts/titles_per_year.png)
-![Average Movie Duration by Decade](charts/movie_runtime_trend.png)
+
 
 ## How to Run
 1. Open `netflix_pyspark_pipeline.ipynb` in Google Colab.
